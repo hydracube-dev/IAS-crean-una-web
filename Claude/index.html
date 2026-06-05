@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🏆 FIFA World Cup 2026 — Guía del Aficionado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,700;0,900;1,700&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+:root {
+  --dark:    #07090f;
+  --surface: #0c1220;
+  --card:    #111827;
+  --card2:   #19253a;
+  --border:  rgba(255,255,255,0.09);
+  --text:    #eef2ff;
+  --muted:   rgba(238,242,255,0.5);
+
+  --red:     #E61D25;
+  --green:   #006847;
+  --blue:    #1C3177;
+  --lgr:     #3CAC3B;
+  --gold:    #D4AF37;
+  --can:     #FF0000;
+
+  --ff-disp: 'Bebas Neue', 'Impact', sans-serif;
+  --ff-cond: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --ff-body: 'Barlow', 'Arial', sans-serif;
+}
+
+body { background: var(--dark); color: var(--text); font-family: var(--ff-body); line-height: 1.6; overflow-x: hidden; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--dark); }
+::-webkit-scrollbar-thumb { background: var(--red); border-radius: 3px; }
+
+/* ─── NAV ─────────────────────────────────────── */
+.nav {
+  position: sticky; top: 0; z-index: 200;
+  background: rgba(7,9,15,0.94);
+  backdrop-filter: blur(16px);
+  border-bottom: 2px solid var(--red);
+  display: flex; align-items: center;
+  overflow-x: auto; scrollbar-width: none;
+  padding: 0 1rem;
+}
+.nav::-webkit-scrollbar { display: none; }
+.nav-brand {
+  font-family: var(--ff-disp);
+  font-size: 1.3rem; color: var(--gold);
+  letter-spacing: .08em; padding: .6rem 1rem .6rem 0;
+  border-right: 1px solid var(--border); margin-right: .4rem;
+  white-space: nowrap; flex-shrink: 0;
+}
+.nav a {
+  font-family: var(--ff-cond); font-weight: 700;
+  font-size: .8rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none;
+  padding: 1rem .9rem; white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: color .2s, border-color .2s;
+}
+.nav a:hover { color: var(--text); border-bottom-color: var(--red); }
+
+/* ─── HERO ─────────────────────────────────────── */
+.hero {
+  position: relative; min-height: 100svh;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  text-align: center; overflow: hidden;
+  padding: 5rem 1.5rem 4rem;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(162deg,
+      #006847 0%, #006847 20%,
+      #fff     20%, #fff    23%,
+      #CE1126 23%, #CE1126 42%,
+      #07090f  42%, #07090f 56%,
+      #1C3177 56%, #1C3177 72%,
+      #fff     72%, #fff    75%,
+      #B22234 75%, #B22234 100%);
+  opacity: .12;
+}
+.hero-bg::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 40%, transparent 20%, #07090f 75%);
+}
+.hero-26 {
+  position: absolute;
+  font-family: var(--ff-disp);
+  font-size: min(72vw, 560px);
+  line-height: 1; color: rgba(255,255,255,.025);
+  letter-spacing: -.03em; pointer-events: none;
+  top: 50%; left: 50%; transform: translate(-50%,-48%);
+}
+/* Floating stars */
+.stars { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.star {
+  position: absolute; border-radius: 50%;
+  background: rgba(212,175,55,.35);
+  animation: twinkle linear infinite;
+}
+@keyframes twinkle {
+  0%,100% { opacity:.1; transform: scale(1); }
+  50% { opacity:.7; transform: scale(1.4); }
+}
+
+.hero-content { position: relative; z-index: 2; }
+
+.hero-eyebrow {
+  font-family: var(--ff-cond); font-weight: 900;
+  font-size: .85rem; letter-spacing: .35em; text-transform: uppercase;
+  color: var(--red); margin-bottom: .8rem;
+  animation: fadeUp .7s .1s both;
+}
+.hero-title {
+  font-family: var(--ff-disp);
+  font-size: min(17vw, 140px); line-height: .88;
+  letter-spacing: .03em;
+  background: linear-gradient(150deg, #fff 0%, #D4AF37 35%, #fff 65%, #E61D25 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  margin-bottom: .3rem;
+  animation: fadeUp .7s .2s both;
+}
+.hero-year {
+  font-family: var(--ff-disp);
+  font-size: min(11vw, 90px); line-height: 1;
+  color: var(--gold); letter-spacing: .12em;
+  animation: fadeUp .7s .3s both;
+}
+.hero-hosts {
+  display: flex; gap: 1.2rem; justify-content: center; align-items: center;
+  margin: 1.8rem 0;
+  font-family: var(--ff-cond); font-weight: 700;
+  font-size: 1.05rem; letter-spacing: .12em;
+  animation: fadeUp .7s .4s both;
+}
+.host-mex { color: #4eca80; }
+.host-usa { color: #7b9ee8; }
+.host-can { color: #ff8080; }
+.h-dot { color: var(--muted); font-size: .45rem; }
+
+.hero-dates {
+  font-family: var(--ff-cond); font-weight: 700;
+  font-size: 1.05rem; letter-spacing: .1em; color: var(--muted);
+  margin-bottom: 2.5rem;
+  animation: fadeUp .7s .45s both;
+}
+.hero-dates b { color: var(--text); }
+
+/* Countdown */
+.countdown {
+  display: flex; gap: 1.2rem; justify-content: center; margin-bottom: 2rem;
+  animation: fadeUp .7s .5s both;
+}
+.cd-unit { display: flex; flex-direction: column; align-items: center; gap: .25rem; }
+.cd-num {
+  font-family: var(--ff-disp);
+  font-size: clamp(2.4rem, 9vw, 4.5rem); line-height: 1;
+  color: var(--text);
+  background: rgba(255,255,255,.05);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--red);
+  padding: .4rem .8rem; min-width: 80px; text-align: center;
+  border-radius: 4px;
+}
+.cd-label {
+  font-family: var(--ff-cond); font-size: .65rem; font-weight: 700;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--muted);
+}
+.hero-kick {
+  font-family: var(--ff-cond); font-weight: 700;
+  font-size: .9rem; letter-spacing: .15em; color: var(--red); text-transform: uppercase;
+  animation: fadeUp .7s .6s both;
+}
+@keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:.3} }
+.live-dot {
+  display: inline-block; width: 8px; height: 8px;
+  background: var(--red); border-radius: 50%;
+  animation: pulse-dot 1.6s ease-in-out infinite; margin-right: .4rem;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── TRICOLOR DIVIDER ──────────────────────────── */
+.tricol {
+  height: 5px;
+  background: linear-gradient(90deg, var(--green) 33.33%, #fff 33.33%, #fff 66.66%, var(--red) 66.66%);
+}
+.tricol-usa {
+  background: linear-gradient(90deg, #1C3177 33.33%, #fff 33.33%, #fff 66.66%, #B22234 66.66%);
+}
+.tricol-can {
+  background: linear-gradient(90deg, #FF0000 40%, #fff 40%, #fff 60%, #FF0000 60%);
+}
+
+/* ─── SECTIONS ──────────────────────────────────── */
+section { padding: 5rem 0; }
+.sec-alt { background: var(--surface); }
+.container { max-width: 1300px; margin: 0 auto; padding: 0 1.5rem; }
+
+.sec-head {
+  display: flex; align-items: flex-start; gap: .8rem; margin-bottom: 3rem;
+}
+.sec-num {
+  font-family: var(--ff-disp);
+  font-size: 6rem; line-height: 1;
+  color: rgba(255,255,255,.04); letter-spacing: -.02em; flex-shrink: 0;
+}
+.sec-titles h2 {
+  font-family: var(--ff-disp);
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  line-height: .95; letter-spacing: .05em;
+}
+.sec-titles p {
+  font-family: var(--ff-cond); font-weight: 700;
+  font-size: .8rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted);
+  margin-top: .3rem;
+}
+.c-red h2 { color: var(--red); }
+.c-green h2 { color: var(--lgr); }
+.c-blue h2 { color: #7b9ee8; }
+.c-gold h2 { color: var(--gold); }
+
+/* ─── GROUPS ────────────────────────────────────── */
+.groups-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.grp-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; overflow: hidden;
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.grp-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255,255,255,.18);
+  box-shadow: 0 12px 32px rgba(0,0,0,.35);
+}
+.grp-head {
+  padding: .65rem 1rem;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.grp-letter {
+  font-family: var(--ff-disp); font-size: 2.2rem; line-height: 1; color: #fff;
+}
+.grp-seed-txt {
+  font-family: var(--ff-cond); font-size: .62rem; font-weight: 700;
+  letter-spacing: .06em; color: rgba(255,255,255,.65); text-align: right;
+}
+.grp-teams { padding: .3rem 0; }
+.t-row {
+  display: flex; align-items: center; gap: .65rem;
+  padding: .52rem 1rem;
+  border-bottom: 1px solid rgba(255,255,255,.04);
+  font-size: .88rem; transition: background .15s;
+}
+.t-row:last-child { border-bottom: none; }
+.t-row:hover { background: rgba(255,255,255,.04); }
+.t-flag { font-size: 1.25rem; flex-shrink: 0; line-height: 1; }
+.t-name { flex: 1; font-weight: 600; }
+.t-seed-badge {
+  font-family: var(--ff-cond); font-size: .6rem; font-weight: 700;
+  color: var(--gold); letter-spacing: .05em; text-transform: uppercase;
+  background: rgba(212,175,55,.12); border: 1px solid rgba(212,175,55,.3);
+  padding: .12rem .35rem; border-radius: 3px;
+}
+
+/* Group header colors: alternating tricolor */
+.gh-mex { background: linear-gradient(120deg, #005838, #007849); }
+.gh-usa { background: linear-gradient(120deg, #142669, #1e3585); }
+.gh-can { background: linear-gradient(120deg, #c40000, #e00000); }
+.gh-gold{ background: linear-gradient(120deg, #9a7a10, #b89320); }
+
+/* ─── CALENDAR ───────────────────────────────────── */
+.cal-legend {
+  display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: 1.5rem;
+}
+.leg-item {
+  display: flex; align-items: center; gap: .4rem;
+  font-family: var(--ff-cond); font-size: .75rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+}
+.leg-dot { width: 10px; height: 10px; border-radius: 50%; }
+
+.cal-section { margin-bottom: 3rem; }
+.cal-round-label {
+  font-family: var(--ff-disp); font-size: 1.4rem; letter-spacing: .1em;
+  color: var(--gold); margin-bottom: 1rem;
+  display: flex; align-items: center; gap: .8rem;
+}
+.round-badge {
+  font-family: var(--ff-cond); font-size: .65rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase;
+  padding: .2rem .6rem; border-radius: 3px;
+}
+.rb-group { background: var(--green); color: #fff; }
+.rb-knock { background: var(--red); color: #fff; }
+.rb-final { background: var(--gold); color: #000; }
+
+.day-block { margin-bottom: 1.6rem; }
+.day-label {
+  font-family: var(--ff-cond); font-weight: 900;
+  font-size: .78rem; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--muted); padding: .4rem 0; border-bottom: 1px solid var(--border);
+  margin-bottom: .6rem;
+}
+.fix-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-left: 4px solid var(--red);
+  border-radius: 0 7px 7px 0; padding: .8rem 1.2rem;
+  margin-bottom: .45rem;
+  display: grid; grid-template-columns: 72px 1fr auto;
+  align-items: center; gap: 1rem;
+  transition: background .2s;
+}
+.fix-card:hover { background: var(--card2); }
+.fix-card.knock { border-left-color: var(--gold); }
+.fix-card.final { border-left-color: var(--lgr); border-left-width: 6px; }
+.fix-time {
+  text-align: center;
+  font-family: var(--ff-disp); font-size: 1.4rem; color: var(--text); line-height: 1;
+}
+.fix-time-sub {
+  font-family: var(--ff-cond); font-size: .62rem; font-weight: 700;
+  color: var(--muted); text-align: center; letter-spacing: .05em;
+}
+.fix-match { display: flex; flex-direction: column; gap: .1rem; }
+.fix-teams {
+  font-family: var(--ff-cond); font-weight: 700;
+  font-size: 1.05rem; letter-spacing: .03em; line-height: 1.2;
+}
+.fix-venue { font-size: .78rem; color: var(--muted); }
+.fix-tag {
+  font-family: var(--ff-cond); font-weight: 900;
+  font-size: .72rem; letter-spacing: .08em; text-transform: uppercase;
+  padding: .2rem .55rem; border-radius: 4px; text-align: center; white-space: nowrap;
+}
+.tag-g {
+  background: rgba(0,104,71,.25); border: 1px solid rgba(0,104,71,.4); color: #4eca80;
+}
+.tag-k {
+  background: rgba(212,175,55,.15); border: 1px solid rgba(212,175,55,.35); color: var(--gold);
+}
+.tag-f {
+  background: rgba(60,172,59,.2); border: 1px solid rgba(60,172,59,.4); color: var(--lgr);
+}
+
+.knockout-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: .8rem;
+}
+.ko-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1.1rem 1.3rem;
+  display: flex; flex-direction: column; gap: .3rem;
+}
+.ko-round {
+  font-family: var(--ff-cond); font-weight: 900; font-size: .75rem;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--gold);
+}
+.ko-dates {
+  font-family: var(--ff-disp); font-size: 1.4rem; letter-spacing: .06em;
+}
+.ko-info { font-size: .82rem; color: var(--muted); }
+.ko-count {
+  font-family: var(--ff-cond); font-size: .8rem; font-weight: 700;
+  color: var(--muted); margin-top: .2rem;
+}
+
+/* ─── VENUES ─────────────────────────────────────── */
+.country-sec { margin-bottom: 3rem; }
+.ctry-head {
+  display: flex; align-items: center; gap: 1rem;
+  padding-bottom: .8rem; margin-bottom: 1.5rem;
+  border-bottom: 3px solid;
+}
+.ctry-mex { border-color: var(--green); }
+.ctry-usa { border-color: #1C3177; }
+.ctry-can { border-color: #FF0000; }
+.ctry-flag { font-size: 2.8rem; }
+.ctry-name {
+  font-family: var(--ff-disp); font-size: 2rem; letter-spacing: .08em;
+}
+.ctry-meta {
+  font-family: var(--ff-cond); font-size: .75rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--muted);
+}
+.venues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: .9rem;
+}
+.venue-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1.1rem 1.2rem;
+  display: flex; flex-direction: column; gap: .3rem;
+  transition: transform .2s, border-color .2s;
+}
+.venue-card:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.18); }
+.venue-city-badge {
+  font-family: var(--ff-cond); font-size: .68rem; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+  display: flex; align-items: center; gap: .4rem;
+}
+.venue-name {
+  font-family: var(--ff-cond); font-weight: 700;
+  font-size: 1.05rem; letter-spacing: .03em; color: var(--text);
+  line-height: 1.2;
+}
+.venue-cap {
+  font-family: var(--ff-disp); font-size: 1.1rem; color: var(--gold);
+  letter-spacing: .05em; margin-top: .2rem;
+}
+.venue-cap-label { font-size: .7rem; color: var(--muted); }
+
+/* ─── TIMEZONES ─────────────────────────────────── */
+.tz-tool {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 12px; padding: 2rem; margin-bottom: 2rem;
+}
+.tz-tool h3 {
+  font-family: var(--ff-disp); font-size: 1.6rem; letter-spacing: .1em;
+  color: var(--gold); margin-bottom: .4rem;
+}
+.tz-tool p {
+  font-size: .85rem; color: var(--muted); margin-bottom: 1.4rem;
+}
+.tz-controls {
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.6rem;
+}
+.tz-controls label {
+  font-family: var(--ff-cond); font-weight: 700; font-size: .82rem;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+}
+#tz-input {
+  background: var(--card2); border: 1px solid var(--border);
+  color: var(--text); padding: .5rem 1rem; border-radius: 6px;
+  font-family: var(--ff-disp); font-size: 1.6rem; letter-spacing: .1em; width: 130px;
+  outline: none; transition: border-color .2s;
+}
+#tz-input:focus { border-color: var(--gold); }
+
+.tz-table { width: 100%; border-collapse: collapse; }
+.tz-table th {
+  font-family: var(--ff-cond); font-weight: 700; font-size: .75rem;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--muted);
+  padding: .5rem 1rem; text-align: left; border-bottom: 1px solid var(--border);
+}
+.tz-table td { padding: .65rem 1rem; border-bottom: 1px solid rgba(255,255,255,.04); font-size: .9rem; }
+.tz-table tr:hover td { background: rgba(255,255,255,.025); }
+.tz-table .host-row td { background: rgba(212,175,55,.05); }
+.tz-city { font-weight: 600; }
+.tz-zone { color: var(--muted); font-size: .78rem; }
+.tz-time {
+  font-family: var(--ff-disp); font-size: 1.6rem; letter-spacing: .06em;
+}
+.tz-note { font-size: .75rem; color: var(--muted); }
+
+.tz-refgames {
+  margin-top: 1.5rem;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .6rem;
+}
+.ref-game {
+  background: var(--card2); border: 1px solid var(--border); border-radius: 6px;
+  padding: .7rem 1rem; cursor: pointer; transition: border-color .2s;
+}
+.ref-game:hover { border-color: var(--gold); }
+.ref-time {
+  font-family: var(--ff-disp); font-size: 1.2rem; color: var(--gold); letter-spacing: .06em;
+}
+.ref-name { font-size: .8rem; color: var(--muted); }
+
+/* ─── TEAMS / SELECCIONES ────────────────────────── */
+.conf-tabs {
+  display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 2rem;
+}
+.conf-btn {
+  font-family: var(--ff-cond); font-weight: 700; font-size: .8rem;
+  letter-spacing: .1em; text-transform: uppercase;
+  padding: .45rem 1.1rem; background: var(--card);
+  border: 1px solid var(--border); color: var(--muted);
+  border-radius: 4px; cursor: pointer; transition: all .2s;
+}
+.conf-btn:hover, .conf-btn.active {
+  background: var(--green); border-color: var(--green); color: #fff;
+}
+.conf-section { display: none; }
+.conf-section.on { display: block; }
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: .7rem;
+}
+.team-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; padding: .9rem 1rem;
+  display: flex; align-items: center; gap: .8rem;
+  transition: transform .15s, border-color .2s;
+}
+.team-card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,.18); }
+.tf { font-size: 1.9rem; flex-shrink: 0; line-height: 1; }
+.tc-name {
+  font-family: var(--ff-cond); font-weight: 700;
+  font-size: .92rem; letter-spacing: .03em;
+}
+.tc-grp {
+  font-family: var(--ff-cond); font-size: .7rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+}
+
+/* ─── DONDE VERLO ────────────────────────────────── */
+.broadcast-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.1rem;
+}
+.bc-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 10px; overflow: hidden;
+}
+.bc-head {
+  padding: 1rem 1.2rem; display: flex; align-items: center; gap: .8rem;
+  border-bottom: 1px solid var(--border);
+}
+.bc-flag { font-size: 2.2rem; }
+.bc-cname {
+  font-family: var(--ff-disp); font-size: 1.3rem; letter-spacing: .08em;
+}
+.bc-region {
+  font-family: var(--ff-cond); font-size: .7rem; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+}
+.bc-body { padding: .8rem 1.2rem; }
+.bc-opt {
+  display: flex; align-items: center; gap: .7rem;
+  padding: .45rem 0; border-bottom: 1px solid rgba(255,255,255,.04);
+}
+.bc-opt:last-child { border-bottom: none; }
+.bc-badge {
+  font-family: var(--ff-cond); font-size: .62rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase;
+  padding: .18rem .5rem; border-radius: 3px; flex-shrink: 0; min-width: 56px; text-align: center;
+}
+.b-tv { background: rgba(0,104,71,.2); border: 1px solid rgba(0,104,71,.35); color: #4eca80; }
+.b-st { background: rgba(28,49,119,.3); border: 1px solid rgba(100,140,255,.3); color: #7b9ee8; }
+.b-fr { background: rgba(212,175,55,.15); border: 1px solid rgba(212,175,55,.3); color: var(--gold); }
+.bc-name { font-weight: 600; font-size: .88rem; }
+.bc-note { font-size: .77rem; color: var(--muted); }
+
+/* ─── FORMAT BOX ─────────────────────────────────── */
+.format-box {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 1.5rem 1.8rem; margin-bottom: 2.5rem;
+}
+.format-box h3 {
+  font-family: var(--ff-disp); font-size: 1.3rem; letter-spacing: .1em; color: var(--gold); margin-bottom: 1rem;
+}
+.fmt-stages {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 0;
+}
+.fmt-stage {
+  background: var(--card2); border: 1px solid var(--border);
+  padding: .7rem 1rem; text-align: center;
+}
+.fmt-stage:first-child { border-radius: 8px 0 0 8px; }
+.fmt-stage:last-child { border-radius: 0 8px 8px 0; }
+.fmt-n { font-family: var(--ff-disp); font-size: 1.3rem; color: var(--text); line-height: 1; }
+.fmt-l { font-family: var(--ff-cond); font-size: .65rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.fmt-d { font-size: .68rem; color: var(--muted); margin-top: .2rem; }
+.fmt-arr { color: var(--muted); padding: 0 .2rem; font-size: 1.1rem; align-self: center; }
+
+/* ─── FOOTER ─────────────────────────────────────── */
+footer {
+  background: #040609; padding: 3rem 1.5rem;
+  text-align: center;
+  border-top: 6px solid;
+  border-image: linear-gradient(90deg, var(--green), #fff 33%, var(--red) 66%, #1C3177) 1;
+}
+.ft-logo { font-family: var(--ff-disp); font-size: 3rem; letter-spacing: .1em; color: var(--gold); margin-bottom: .4rem; }
+.ft-flags { font-size: 1.8rem; margin-bottom: .8rem; }
+.ft-text {
+  font-family: var(--ff-cond); font-size: .8rem; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--muted);
+}
+.ft-links { display: flex; gap: 1.5rem; justify-content: center; margin-top: 1.2rem; }
+.ft-links a {
+  font-family: var(--ff-cond); font-size: .8rem; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+  text-decoration: none; transition: color .2s;
+}
+.ft-links a:hover { color: var(--gold); }
+
+/* ─── RESPONSIVE ─────────────────────────────────── */
+@media (max-width: 600px) {
+  .fix-card { grid-template-columns: 56px 1fr; }
+  .fix-card .fix-tag { display: none; }
+  .groups-grid { grid-template-columns: 1fr 1fr; }
+  .countdown { gap: .7rem; }
+  .cd-num { min-width: 60px; font-size: 2.2rem; padding: .35rem .55rem; }
+  .fmt-stages { flex-direction: column; width: 100%; }
+  .fmt-stage { border-radius: 0 !important; width: 100%; }
+  .fmt-arr { transform: rotate(90deg); }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav-brand">⚽ WC 2026</div>
+  <a href="#grupos">Grupos</a>
+  <a href="#calendario">Calendario</a>
+  <a href="#sedes">Sedes</a>
+  <a href="#horarios">Horarios</a>
+  <a href="#selecciones">Selecciones</a>
+  <a href="#dondeVerlo">Dónde Verlo</a>
+</nav>
+
+<!-- ═══ HERO ═══════════════════════════════════════ -->
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-26">26</div>
+  <div class="stars" id="starsEl"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">⚽ Copa Mundial de la FIFA — We Are 26</div>
+    <h1 class="hero-title">FIFA<br>WORLD<br>CUP</h1>
+    <div class="hero-year">2026</div>
+    <div class="hero-hosts">
+      <span class="host-mex">🇲🇽 México</span>
+      <span class="h-dot">●</span>
+      <span class="host-usa">🇺🇸 EE.UU.</span>
+      <span class="h-dot">●</span>
+      <span class="host-can">🇨🇦 Canadá</span>
+    </div>
+    <div class="hero-dates">
+      <b>11 Junio — 19 Julio 2026</b> &nbsp;·&nbsp; 48 Equipos &nbsp;·&nbsp; 104 Partidos &nbsp;·&nbsp; 16 Sedes
+    </div>
+    <div class="countdown">
+      <div class="cd-unit"><div class="cd-num" id="cd-d">07</div><div class="cd-label">Días</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cd-h">00</div><div class="cd-label">Horas</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cd-m">00</div><div class="cd-label">Minutos</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cd-s">00</div><div class="cd-label">Segundos</div></div>
+    </div>
+    <div class="hero-kick">
+      <span class="live-dot"></span> Primer partido · México 🇲🇽 vs 🇿🇦 Sudáfrica · Estadio Azteca · 11 Jun, 15:00 ET
+    </div>
+  </div>
+</header>
+
+<div class="tricol"></div>
+
+<!-- ═══ GRUPOS ═══════════════════════════════════ -->
+<section id="grupos" class="sec-alt">
+<div class="container">
+  <div class="sec-head">
+    <div class="sec-num">01</div>
+    <div class="sec-titles c-red">
+      <h2>Fase de Grupos</h2>
+      <p>12 grupos · 4 equipos cada uno · 48 selecciones clasificadas</p>
+    </div>
+  </div>
+
+  <div class="format-box">
+    <h3>🏆 Formato del Torneo 2026</h3>
+    <div class="fmt-stages">
+      <div class="fmt-stage"><div class="fmt-n">48</div><div class="fmt-l">Equipos</div><div class="fmt-d">12 grupos de 4</div></div>
+      <div class="fmt-arr">→</div>
+      <div class="fmt-stage"><div class="fmt-n">32</div><div class="fmt-l">Dieciseisavos</div><div class="fmt-d">Jun 29 – Jul 4</div></div>
+      <div class="fmt-arr">→</div>
+      <div class="fmt-stage"><div class="fmt-n">16</div><div class="fmt-l">Octavos</div><div class="fmt-d">Jul 4 – Jul 7</div></div>
+      <div class="fmt-arr">→</div>
+      <div class="fmt-stage"><div class="fmt-n">8</div><div class="fmt-l">Cuartos</div><div class="fmt-d">Jul 7 – Jul 9</div></div>
+      <div class="fmt-arr">→</div>
+      <div class="fmt-stage"><div class="fmt-n">4</div><div class="fmt-l">Semis</div><div class="fmt-d">Jul 13 + 15</div></div>
+      <div class="fmt-arr">→</div>
+      <div class="fmt-stage"><div class="fmt-n">1</div><div class="fmt-l">Final</div><div class="fmt-d">Jul 19 · MetLife</div></div>
+    </div>
+  </div>
+
+  <div class="groups-grid">
+
+    <!-- A -->
+    <div class="grp-card">
+      <div class="grp-head gh-mex">
+        <div class="grp-letter">A</div>
+        <div class="grp-seed-txt">🇲🇽 Ciudad de México<br>Guadalajara · Monterrey</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇲🇽</div><div class="t-name">México</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇿🇦</div><div class="t-name">Sudáfrica</div></div>
+        <div class="t-row"><div class="t-flag">🇰🇷</div><div class="t-name">Corea del Sur</div></div>
+        <div class="t-row"><div class="t-flag">🇨🇿</div><div class="t-name">Chequia</div></div>
+      </div>
+    </div>
+
+    <!-- B -->
+    <div class="grp-card">
+      <div class="grp-head gh-can">
+        <div class="grp-letter">B</div>
+        <div class="grp-seed-txt">🇨🇦 Toronto<br>Vancouver</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇨🇦</div><div class="t-name">Canadá</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇧🇦</div><div class="t-name">Bosnia y Herz.</div></div>
+        <div class="t-row"><div class="t-flag">🇶🇦</div><div class="t-name">Catar</div></div>
+        <div class="t-row"><div class="t-flag">🇨🇭</div><div class="t-name">Suiza</div></div>
+      </div>
+    </div>
+
+    <!-- C -->
+    <div class="grp-card">
+      <div class="grp-head gh-usa">
+        <div class="grp-letter">C</div>
+        <div class="grp-seed-txt">🇺🇸 Houston<br>Los Ángeles</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇧🇷</div><div class="t-name">Brasil</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇲🇦</div><div class="t-name">Marruecos</div></div>
+        <div class="t-row"><div class="t-flag">🇭🇹</div><div class="t-name">Haití</div></div>
+        <div class="t-row"><div class="t-flag">🏴󠁧󠁢󠁳󠁣󠁴󠁿</div><div class="t-name">Escocia</div></div>
+      </div>
+    </div>
+
+    <!-- D -->
+    <div class="grp-card">
+      <div class="grp-head gh-gold">
+        <div class="grp-letter">D</div>
+        <div class="grp-seed-txt">🇺🇸 Los Ángeles<br>Seattle</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇺🇸</div><div class="t-name">EE.UU.</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇵🇾</div><div class="t-name">Paraguay</div></div>
+        <div class="t-row"><div class="t-flag">🇦🇺</div><div class="t-name">Australia</div></div>
+        <div class="t-row"><div class="t-flag">🇹🇷</div><div class="t-name">Türkiye</div></div>
+      </div>
+    </div>
+
+    <!-- E -->
+    <div class="grp-card">
+      <div class="grp-head gh-mex">
+        <div class="grp-letter">E</div>
+        <div class="grp-seed-txt">🇺🇸 Nueva York<br>Filadelfia</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇩🇪</div><div class="t-name">Alemania</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇨🇼</div><div class="t-name">Curaçao</div></div>
+        <div class="t-row"><div class="t-flag">🇨🇮</div><div class="t-name">Costa de Marfil</div></div>
+        <div class="t-row"><div class="t-flag">🇪🇨</div><div class="t-name">Ecuador</div></div>
+      </div>
+    </div>
+
+    <!-- F -->
+    <div class="grp-card">
+      <div class="grp-head gh-can">
+        <div class="grp-letter">F</div>
+        <div class="grp-seed-txt">🇲🇽 Monterrey<br>Dallas</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇳🇱</div><div class="t-name">Países Bajos</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇯🇵</div><div class="t-name">Japón</div></div>
+        <div class="t-row"><div class="t-flag">🇸🇪</div><div class="t-name">Suecia</div></div>
+        <div class="t-row"><div class="t-flag">🇹🇳</div><div class="t-name">Túnez</div></div>
+      </div>
+    </div>
+
+    <!-- G -->
+    <div class="grp-card">
+      <div class="grp-head gh-usa">
+        <div class="grp-letter">G</div>
+        <div class="grp-seed-txt">🇺🇸 Miami<br>Nashville</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇧🇪</div><div class="t-name">Bélgica</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇪🇬</div><div class="t-name">Egipto</div></div>
+        <div class="t-row"><div class="t-flag">🇮🇷</div><div class="t-name">Irán</div></div>
+        <div class="t-row"><div class="t-flag">🇳🇿</div><div class="t-name">Nueva Zelanda</div></div>
+      </div>
+    </div>
+
+    <!-- H -->
+    <div class="grp-card">
+      <div class="grp-head gh-gold">
+        <div class="grp-letter">H</div>
+        <div class="grp-seed-txt">🇺🇸 San Francisco<br>Kansas City</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇪🇸</div><div class="t-name">España</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇨🇻</div><div class="t-name">Cabo Verde</div></div>
+        <div class="t-row"><div class="t-flag">🇸🇦</div><div class="t-name">Arabia Saudí</div></div>
+        <div class="t-row"><div class="t-flag">🇺🇾</div><div class="t-name">Uruguay</div></div>
+      </div>
+    </div>
+
+    <!-- I -->
+    <div class="grp-card">
+      <div class="grp-head gh-mex">
+        <div class="grp-letter">I</div>
+        <div class="grp-seed-txt">🇺🇸 Boston<br>Nueva York</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇫🇷</div><div class="t-name">Francia</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇸🇳</div><div class="t-name">Senegal</div></div>
+        <div class="t-row"><div class="t-flag">🇮🇶</div><div class="t-name">Irak</div></div>
+        <div class="t-row"><div class="t-flag">🇳🇴</div><div class="t-name">Noruega</div></div>
+      </div>
+    </div>
+
+    <!-- J -->
+    <div class="grp-card">
+      <div class="grp-head gh-can">
+        <div class="grp-letter">J</div>
+        <div class="grp-seed-txt">🇺🇸 Nueva York<br>Dallas</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇦🇷</div><div class="t-name">Argentina</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇩🇿</div><div class="t-name">Argelia</div></div>
+        <div class="t-row"><div class="t-flag">🇦🇹</div><div class="t-name">Austria</div></div>
+        <div class="t-row"><div class="t-flag">🇯🇴</div><div class="t-name">Jordania</div></div>
+      </div>
+    </div>
+
+    <!-- K -->
+    <div class="grp-card">
+      <div class="grp-head gh-usa">
+        <div class="grp-letter">K</div>
+        <div class="grp-seed-txt">🇺🇸 Houston<br>Miami</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🇵🇹</div><div class="t-name">Portugal</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇨🇩</div><div class="t-name">DR Congo</div></div>
+        <div class="t-row"><div class="t-flag">🇺🇿</div><div class="t-name">Uzbekistán</div></div>
+        <div class="t-row"><div class="t-flag">🇨🇴</div><div class="t-name">Colombia</div></div>
+      </div>
+    </div>
+
+    <!-- L -->
+    <div class="grp-card">
+      <div class="grp-head gh-gold">
+        <div class="grp-letter">L</div>
+        <div class="grp-seed-txt">🇺🇸 Dallas<br>Atlanta</div>
+      </div>
+      <div class="grp-teams">
+        <div class="t-row"><div class="t-flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div><div class="t-name">Inglaterra</div><div class="t-seed-badge">Cabeza</div></div>
+        <div class="t-row"><div class="t-flag">🇭🇷</div><div class="t-name">Croacia</div></div>
+        <div class="t-row"><div class="t-flag">🇬🇭</div><div class="t-name">Ghana</div></div>
+        <div class="t-row"><div class="t-flag">🇵🇦</div><div class="t-name">Panamá</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<div class="tricol-usa"></div>
+
+<!-- ═══ CALENDARIO ═════════════════════════════ -->
+<section id="calendario">
+<div class="container">
+  <div class="sec-head">
+    <div class="sec-num">02</div>
+    <div class="sec-titles c-gold">
+      <h2>Calendario</h2>
+      <p>Horarios en Hora del Este (ET) · Jun 11 – Jul 19 · 104 partidos</p>
+    </div>
+  </div>
+
+  <!-- JORNADA 1 -->
+  <div class="cal-section">
+    <div class="cal-round-label">
+      Jornada 1 — Fase de Grupos
+      <span class="round-badge rb-group">Jun 11 – 16</span>
+    </div>
+
+    <div class="day-block">
+      <div class="day-label">Jueves 11 de Junio</div>
+      <div class="fix-card">
+        <div><div class="fix-time">15:00</div><div class="fix-time-sub">ET · 14:00 CT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇲🇽 México vs Sudáfrica 🇿🇦</div><div class="fix-venue">📍 Estadio Azteca · Ciudad de México</div></div>
+        <div class="fix-tag tag-g">Grupo A</div>
+      </div>
+      <div class="fix-card">
+        <div><div class="fix-time">22:00</div><div class="fix-time-sub">ET · 21:00 CT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇰🇷 Corea del Sur vs Chequia 🇨🇿</div><div class="fix-venue">📍 Estadio Akron · Guadalajara</div></div>
+        <div class="fix-tag tag-g">Grupo A</div>
+      </div>
+    </div>
+
+    <div class="day-block">
+      <div class="day-label">Viernes 12 de Junio</div>
+      <div class="fix-card">
+        <div><div class="fix-time">18:00</div><div class="fix-time-sub">ET · 15:00 PT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇨🇦 Canadá vs Bosnia y Herz. 🇧🇦</div><div class="fix-venue">📍 BMO Field · Toronto</div></div>
+        <div class="fix-tag tag-g">Grupo B</div>
+      </div>
+      <div class="fix-card">
+        <div><div class="fix-time">21:00</div><div class="fix-time-sub">ET · 18:00 PT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇺🇸 EE.UU. vs Paraguay 🇵🇾</div><div class="fix-venue">📍 SoFi Stadium · Los Ángeles</div></div>
+        <div class="fix-tag tag-g">Grupo D</div>
+      </div>
+    </div>
+
+    <div class="day-block">
+      <div class="day-label">Sábado 13 de Junio</div>
+      <div class="fix-card">
+        <div><div class="fix-time">18:00</div><div class="fix-time-sub">ET · 17:00 CT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇧🇷 Brasil vs Marruecos 🇲🇦</div><div class="fix-venue">📍 NRG Stadium · Houston</div></div>
+        <div class="fix-tag tag-g">Grupo C</div>
+      </div>
+      <div class="fix-card">
+        <div><div class="fix-time">22:00</div><div class="fix-time-sub">ET · 21:00 CT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇩🇪 Alemania vs Curaçao 🇨🇼</div><div class="fix-venue">📍 MetLife Stadium · Nueva York/NJ</div></div>
+        <div class="fix-tag tag-g">Grupo E</div>
+      </div>
+    </div>
+
+    <div class="day-block">
+      <div class="day-label">Domingo 14 de Junio</div>
+      <div class="fix-card">
+        <div><div class="fix-time">16:00</div><div class="fix-time-sub">ET · 15:00 CT</div></div>
+        <div class="fix-match"><div class="fix-teams">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Inglaterra vs Croacia 🇭🇷</div><div class="fix-venue">📍 AT&T Stadium · Dallas/Arlington</div></div>
+        <div class="fix-tag tag-g">Grupo L</div>
+      </div>
+      <div class="fix-card">
+        <div><div class="fix-time">20:00</div><div class="fix-time-sub">ET · 19:00 CT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇸🇪 Suecia vs Túnez 🇹🇳</div><div class="fix-venue">📍 Estadio BBVA · Monterrey</div></div>
+        <div class="fix-tag tag-g">Grupo F</div>
+      </div>
+    </div>
+
+    <div class="day-block">
+      <div class="day-label">Lunes 15 de Junio</div>
+      <div class="fix-card">
+        <div><div class="fix-time">16:00</div><div class="fix-time-sub">ET · 13:00 PT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇦🇷 Argentina vs Argelia 🇩🇿</div><div class="fix-venue">📍 MetLife Stadium · Nueva York/NJ</div></div>
+        <div class="fix-tag tag-g">Grupo J</div>
+      </div>
+      <div class="fix-card">
+        <div><div class="fix-time">20:00</div><div class="fix-time-sub">ET · 17:00 PT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇪🇸 España vs Cabo Verde 🇨🇻</div><div class="fix-venue">📍 Levi's Stadium · San Francisco</div></div>
+        <div class="fix-tag tag-g">Grupo H</div>
+      </div>
+    </div>
+
+    <div class="day-block">
+      <div class="day-label">Martes 16 de Junio</div>
+      <div class="fix-card">
+        <div><div class="fix-time">16:00</div><div class="fix-time-sub">ET · 15:00 CT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇵🇹 Portugal vs DR Congo 🇨🇩</div><div class="fix-venue">📍 NRG Stadium · Houston</div></div>
+        <div class="fix-tag tag-g">Grupo K</div>
+      </div>
+      <div class="fix-card">
+        <div><div class="fix-time">20:00</div><div class="fix-time-sub">ET · 19:00 CT</div></div>
+        <div class="fix-match"><div class="fix-teams">🇫🇷 Francia vs Irak 🇮🇶</div><div class="fix-venue">📍 Gillette Stadium · Boston</div></div>
+        <div class="fix-tag tag-g">Grupo I</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FASE ELIMINATORIA -->
+  <div class="cal-section" style="margin-top: 2rem;">
+    <div class="cal-round-label">
+      Fase Eliminatoria
+      <span class="round-badge rb-knock">Rondas 4 – 7</span>
+    </div>
+    <div class="knockout-grid">
+      <div class="ko-card">
+        <div class="ko-round">⚔️ Dieciseisavos de Final</div>
+        <div class="ko-dates">29 Jun – 4 Jul</div>
+        <div class="ko-info">Los 2 mejores de cada grupo + 8 mejores terceros</div>
+        <div class="ko-count">32 equipos · 16 partidos</div>
+      </div>
+      <div class="ko-card">
+        <div class="ko-round">⚔️ Octavos de Final</div>
+        <div class="ko-dates">4 – 7 Jul</div>
+        <div class="ko-info">Los 16 ganadores de dieciseisavos</div>
+        <div class="ko-count">16 equipos · 8 partidos</div>
+      </div>
+      <div class="ko-card">
+        <div class="ko-round">⚔️ Cuartos de Final</div>
+        <div class="ko-dates">7 – 9 Jul</div>
+        <div class="ko-info">8 equipos compiten por el pase a semis</div>
+        <div class="ko-count">8 equipos · 4 partidos</div>
+      </div>
+      <div class="ko-card">
+        <div class="ko-round">⚔️ Semifinales</div>
+        <div class="ko-dates">13 + 15 Jul</div>
+        <div class="ko-info">Los 4 mejores del torneo</div>
+        <div class="ko-count">4 equipos · 2 partidos</div>
+      </div>
+      <div class="ko-card" style="border-color: rgba(212,175,55,.4);">
+        <div class="ko-round" style="color: var(--red);">🥉 Tercer Puesto</div>
+        <div class="ko-dates">18 Jul</div>
+        <div class="ko-info">Hard Rock Stadium · Miami</div>
+        <div class="ko-count">Partido por el bronce</div>
+      </div>
+      <div class="ko-card" style="border-color: rgba(212,175,55,.5); background: rgba(212,175,55,.05);">
+        <div class="ko-round" style="color: var(--gold); font-size: .9rem;">🏆 GRAN FINAL</div>
+        <div class="ko-dates" style="font-size: 2rem; color: var(--gold);">19 Jul</div>
+        <div class="ko-info">MetLife Stadium · Nueva York/NJ</div>
+        <div class="ko-count">18:00 ET · El partido más esperado del mundo</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<div class="tricol-can"></div>
+
+<!-- ═══ SEDES ═══════════════════════════════════ -->
+<section id="sedes" class="sec-alt">
+<div class="container">
+  <div class="sec-head">
+    <div class="sec-num">03</div>
+    <div class="sec-titles c-green">
+      <h2>Sedes</h2>
+      <p>16 estadios en 3 países · 16 ciudades sede</p>
+    </div>
+  </div>
+
+  <!-- México -->
+  <div class="country-sec">
+    <div class="tricol" style="height:3px; margin-bottom: 1.2rem; border-radius: 2px;"></div>
+    <div class="ctry-head ctry-mex">
+      <div class="ctry-flag">🇲🇽</div>
+      <div class="ctry-info">
+        <div class="ctry-name">México</div>
+        <div class="ctry-meta">3 estadios · 3 ciudades · Sede del partido inaugural</div>
+      </div>
+    </div>
+    <div class="venues-grid">
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Ciudad de México</div>
+        <div class="venue-name">Estadio Azteca</div>
+        <div class="venue-cap">87,523 <span class="venue-cap-label">espectadores</span></div>
+        <div style="font-size:.78rem; color: var(--lgr); margin-top:.3rem;">⭐ Recinto del partido inaugural</div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Guadalajara</div>
+        <div class="venue-name">Estadio Akron</div>
+        <div class="venue-cap">49,850 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Monterrey</div>
+        <div class="venue-name">Estadio BBVA</div>
+        <div class="venue-cap">53,500 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EE.UU. -->
+  <div class="country-sec">
+    <div class="tricol-usa" style="height:3px; margin-bottom: 1.2rem; border-radius: 2px;"></div>
+    <div class="ctry-head ctry-usa">
+      <div class="ctry-flag">🇺🇸</div>
+      <div class="ctry-info">
+        <div class="ctry-name">Estados Unidos</div>
+        <div class="ctry-meta">11 estadios · 11 ciudades · Sede de la Gran Final</div>
+      </div>
+    </div>
+    <div class="venues-grid">
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ East Rutherford, NJ (Nueva York)</div>
+        <div class="venue-name">MetLife Stadium</div>
+        <div class="venue-cap">82,500 <span class="venue-cap-label">espectadores</span></div>
+        <div style="font-size:.78rem; color: var(--gold); margin-top:.3rem;">🏆 Sede de la Final — 19 Jul</div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Arlington, TX (Dallas)</div>
+        <div class="venue-name">AT&T Stadium</div>
+        <div class="venue-cap">80,000 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Inglewood, CA (Los Ángeles)</div>
+        <div class="venue-name">SoFi Stadium</div>
+        <div class="venue-cap">70,240 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Houston, TX</div>
+        <div class="venue-name">NRG Stadium</div>
+        <div class="venue-cap">72,220 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Miami Gardens, FL (Miami)</div>
+        <div class="venue-name">Hard Rock Stadium</div>
+        <div class="venue-cap">65,326 <span class="venue-cap-label">espectadores</span></div>
+        <div style="font-size:.78rem; color: var(--red); margin-top:.3rem;">3° Puesto — 18 Jul</div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Santa Clara, CA (San Francisco)</div>
+        <div class="venue-name">Levi's Stadium</div>
+        <div class="venue-cap">68,500 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Foxborough, MA (Boston)</div>
+        <div class="venue-name">Gillette Stadium</div>
+        <div class="venue-cap">65,878 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Philadelphia, PA</div>
+        <div class="venue-name">Lincoln Financial Field</div>
+        <div class="venue-cap">67,594 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Denver, CO</div>
+        <div class="venue-name">Empower Field at Mile High</div>
+        <div class="venue-cap">76,125 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Seattle, WA</div>
+        <div class="venue-name">Lumen Field</div>
+        <div class="venue-cap">68,740 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Nashville, TN</div>
+        <div class="venue-name">Geodis Park</div>
+        <div class="venue-cap">30,000+ <span class="venue-cap-label">espectadores</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Canadá -->
+  <div class="country-sec">
+    <div class="tricol-can" style="height:3px; margin-bottom: 1.2rem; border-radius: 2px;"></div>
+    <div class="ctry-head ctry-can">
+      <div class="ctry-flag">🇨🇦</div>
+      <div class="ctry-info">
+        <div class="ctry-name">Canadá</div>
+        <div class="ctry-meta">2 estadios · 2 ciudades · Canadá juega en casa</div>
+      </div>
+    </div>
+    <div class="venues-grid">
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Toronto, ON</div>
+        <div class="venue-name">BMO Field</div>
+        <div class="venue-cap">45,736 <span class="venue-cap-label">espectadores</span></div>
+        <div style="font-size:.78rem; color: var(--lgr); margin-top:.3rem;">🍁 Canadá abre aquí vs Bosnia</div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-city-badge">🏙️ Vancouver, BC</div>
+        <div class="venue-name">BC Place</div>
+        <div class="venue-cap">54,500 <span class="venue-cap-label">espectadores</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="tricol"></div>
+
+<!-- ═══ HORARIOS ═══════════════════════════════════ -->
+<section id="horarios">
+<div class="container">
+  <div class="sec-head">
+    <div class="sec-num">04</div>
+    <div class="sec-titles c-blue">
+      <h2>Horarios</h2>
+      <p>Convierte el horario ET a tu zona horaria</p>
+    </div>
+  </div>
+
+  <div class="tz-tool">
+    <h3>⏰ Conversor de Horarios</h3>
+    <p>Ingresa el horario ET del partido (Hora del Este, EE.UU.) y ve automáticamente la hora equivalente en tu ciudad.</p>
+    <div class="tz-controls">
+      <label>Hora ET del partido:</label>
+      <input type="time" id="tz-input" value="15:00">
+    </div>
+    <div style="overflow-x:auto;">
+    <table class="tz-table" id="tz-table">
+      <thead>
+        <tr>
+          <th>🌍 Ciudad</th>
+          <th>Zona</th>
+          <th>Hora Local</th>
+          <th>Diferencia</th>
+        </tr>
+      </thead>
+      <tbody id="tz-body"></tbody>
+    </table>
+    </div>
+  </div>
+
+  <div style="font-family: var(--ff-cond); font-weight: 700; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem;">
+    Horarios de referencia — Partidos clave
+  </div>
+  <div class="tz-refgames">
+    <div class="ref-game" onclick="setRef('15:00')">
+      <div class="ref-time">15:00 ET</div>
+      <div class="ref-name">🇲🇽 México vs Sudáfrica (Jun 11)</div>
+    </div>
+    <div class="ref-game" onclick="setRef('18:00')">
+      <div class="ref-time">18:00 ET</div>
+      <div class="ref-name">🇨🇦 Canadá vs Bosnia (Jun 12)</div>
+    </div>
+    <div class="ref-game" onclick="setRef('21:00')">
+      <div class="ref-time">21:00 ET</div>
+      <div class="ref-name">🇺🇸 EE.UU. vs Paraguay (Jun 12)</div>
+    </div>
+    <div class="ref-game" onclick="setRef('22:00')">
+      <div class="ref-time">22:00 ET</div>
+      <div class="ref-name">🇰🇷 Corea del Sur vs Chequia (Jun 11)</div>
+    </div>
+    <div class="ref-game" onclick="setRef('18:00')">
+      <div class="ref-time">18:00 ET</div>
+      <div class="ref-name">🏆 Final — MetLife Stadium (Jul 19)</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="tricol-usa"></div>
+
+<!-- ═══ SELECCIONES ════════════════════════════════ -->
+<section id="selecciones" class="sec-alt">
+<div class="container">
+  <div class="sec-head">
+    <div class="sec-num">05</div>
+    <div class="sec-titles c-gold">
+      <h2>Selecciones</h2>
+      <p>48 naciones clasificadas · 6 confederaciones</p>
+    </div>
+  </div>
+
+  <div class="conf-tabs">
+    <button class="conf-btn active" onclick="showConf('all',this)">🌍 Todas</button>
+    <button class="conf-btn" onclick="showConf('uefa',this)">🇪🇺 UEFA (16)</button>
+    <button class="conf-btn" onclick="showConf('conmebol',this)">🌎 CONMEBOL (6)</button>
+    <button class="conf-btn" onclick="showConf('concacaf',this)">🌏 CONCACAF (6)</button>
+    <button class="conf-btn" onclick="showConf('afc',this)">🌏 AFC (9)</button>
+    <button class="conf-btn" onclick="showConf('caf',this)">🌍 CAF (10)</button>
+    <button class="conf-btn" onclick="showConf('ofc',this)">🌊 OFC (1)</button>
+  </div>
+
+  <div class="teams-grid" id="teams-grid"></div>
+</div>
+</section>
+
+<div class="tricol-can"></div>
+
+<!-- ═══ DONDE VERLO ════════════════════════════════ -->
+<section id="dondeVerlo">
+<div class="container">
+  <div class="sec-head">
+    <div class="sec-num">06</div>
+    <div class="sec-titles c-red">
+      <h2>Dónde Verlo</h2>
+      <p>Canales y plataformas por región — los 104 partidos en vivo</p>
+    </div>
+  </div>
+
+  <div class="broadcast-grid">
+
+    <div class="bc-card">
+      <div class="bc-head">
+        <div class="bc-flag">🇺🇸</div>
+        <div><div class="bc-cname">Estados Unidos</div><div class="bc-region">EN · ES</div></div>
+      </div>
+      <div class="bc-body">
+        <div class="bc-opt"><div class="bc-badge b-tv">TV</div><div><div class="bc-name">Fox / FS1</div><div class="bc-note">En inglés · Cobertura total</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-tv">TV</div><div><div class="bc-name">Telemundo / Universo</div><div class="bc-note">En español · Todos los partidos</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">Peacock (en español)</div><div class="bc-note">104 partidos · Suscripción</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">YouTube TV / FuboTV</div><div class="bc-note">Incluye Fox y Telemundo</div></div></div>
+      </div>
+    </div>
+
+    <div class="bc-card">
+      <div class="bc-head">
+        <div class="bc-flag">🇲🇽</div>
+        <div><div class="bc-cname">México</div><div class="bc-region">País sede</div></div>
+      </div>
+      <div class="bc-body">
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">Televisa — Canal 5 / Canal 9</div><div class="bc-note">32 partidos en TV abierta</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">TV Azteca</div><div class="bc-note">Partidos seleccionados</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">DAZN México</div><div class="bc-note">104 partidos · Suscripción</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">ViX / Blim TV</div><div class="bc-note">Plataformas de streaming</div></div></div>
+      </div>
+    </div>
+
+    <div class="bc-card">
+      <div class="bc-head">
+        <div class="bc-flag">🇨🇦</div>
+        <div><div class="bc-cname">Canadá</div><div class="bc-region">País sede</div></div>
+      </div>
+      <div class="bc-body">
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">CTV / TSN</div><div class="bc-note">En inglés · TV abierta</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-tv">TV</div><div><div class="bc-name">RDS / TVA Sports</div><div class="bc-note">En francés</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">Sportsnet</div><div class="bc-note">Streaming en línea</div></div></div>
+      </div>
+    </div>
+
+    <div class="bc-card">
+      <div class="bc-head">
+        <div class="bc-flag">🇦🇷</div>
+        <div><div class="bc-cname">Argentina</div><div class="bc-region">CONMEBOL</div></div>
+      </div>
+      <div class="bc-body">
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">Telefe</div><div class="bc-note">32 partidos + todos de Argentina</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">TV Pública / TyC Sports</div><div class="bc-note">Cobertura adicional</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">Paramount+ / DSports</div><div class="bc-note">104 partidos completos</div></div></div>
+      </div>
+    </div>
+
+    <div class="bc-card">
+      <div class="bc-head">
+        <div class="bc-flag">🌎</div>
+        <div><div class="bc-cname">Latinoamérica</div><div class="bc-region">CO · PE · EC · CL · UY</div></div>
+      </div>
+      <div class="bc-body">
+        <div class="bc-opt"><div class="bc-badge b-tv">TV</div><div><div class="bc-name">DSports / DGO</div><div class="bc-note">104 partidos · Principal opción</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">Paramount+</div><div class="bc-note">Incluye señal DSports desde Jun 1</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">Canales locales</div><div class="bc-note">Partidos seleccionados por país</div></div></div>
+      </div>
+    </div>
+
+    <div class="bc-card">
+      <div class="bc-head">
+        <div class="bc-flag">🇪🇸</div>
+        <div><div class="bc-cname">España</div><div class="bc-region">UEFA</div></div>
+      </div>
+      <div class="bc-body">
+        <div class="bc-opt"><div class="bc-badge b-tv">TV</div><div><div class="bc-name">DAZN España</div><div class="bc-note">104 partidos · Derechos exclusivos</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-tv">TV</div><div><div class="bc-name">Movistar+ (via DAZN)</div><div class="bc-note">Incluido en pack de fútbol</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">DAZN App</div><div class="bc-note">Móvil · tablet · Smart TV</div></div></div>
+      </div>
+    </div>
+
+    <div class="bc-card">
+      <div class="bc-head">
+        <div class="bc-flag">🇬🇧</div>
+        <div><div class="bc-cname">Reino Unido</div><div class="bc-region">UEFA</div></div>
+      </div>
+      <div class="bc-body">
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">BBC (BBC One / BBC Two)</div><div class="bc-note">Cobertura gratuita completa</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">ITV (ITV1 / ITV4)</div><div class="bc-note">Todos los 104 partidos</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">BBC iPlayer / ITVX</div><div class="bc-note">Streaming gratuito con cuenta</div></div></div>
+      </div>
+    </div>
+
+    <div class="bc-card">
+      <div class="bc-head">
+        <div class="bc-flag">🌐</div>
+        <div><div class="bc-cname">Global</div><div class="bc-region">Digital</div></div>
+      </div>
+      <div class="bc-body">
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">FIFA+ (oficial)</div><div class="bc-note">Highlights y contenido oficial gratis</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-st">Stream</div><div><div class="bc-name">YouTube</div><div class="bc-note">Partner oficial FIFA 2026</div></div></div>
+        <div class="bc-opt"><div class="bc-badge b-fr">Gratis</div><div><div class="bc-name">Sitio oficial FIFA.com</div><div class="bc-note">Estadísticas · Resultados en vivo</div></div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- ═══ FOOTER ══════════════════════════════════════ -->
+<footer>
+  <div class="ft-flags">🇲🇽 🏆 🇺🇸 🌟 🇨🇦</div>
+  <div class="ft-logo">FIFA WORLD CUP 2026</div>
+  <div class="ft-text">We Are 26 · 11 Junio – 19 Julio · 16 Sedes · 3 Naciones · 104 Partidos</div>
+  <div class="ft-links">
+    <a href="https://www.fifa.com/fifaplus/en/tournaments/mens/worldcup/canadamexicousa2026" target="_blank">fifa.com</a>
+    <a href="#grupos">Grupos</a>
+    <a href="#calendario">Calendario</a>
+    <a href="#sedes">Sedes</a>
+    <a href="#horarios">Horarios</a>
+    <a href="#dondeVerlo">Dónde Verlo</a>
+  </div>
+</footer>
+
+<script>
+/* ─── STARS ─────────────────────── */
+(function(){
+  const el = document.getElementById('starsEl');
+  for(let i=0; i<40; i++){
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random()*3+1;
+    s.style.cssText = `
+      width:${size}px; height:${size}px;
+      top:${Math.random()*100}%;
+      left:${Math.random()*100}%;
+      animation-duration:${Math.random()*4+2}s;
+      animation-delay:-${Math.random()*5}s;
+    `;
+    el.appendChild(s);
+  }
+})();
+
+/* ─── COUNTDOWN ─────────────────── */
+(function(){
+  const TARGET = new Date('2026-06-11T19:00:00Z'); // Jun 11, 15:00 ET = 19:00 UTC
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function tick(){
+    const now = new Date();
+    const diff = TARGET - now;
+    if(diff <= 0){
+      ['cd-d','cd-h','cd-m','cd-s'].forEach(id => document.getElementById(id).textContent='00');
+      return;
+    }
+    const days  = Math.floor(diff/864e5);
+    const hours = Math.floor((diff%864e5)/36e5);
+    const mins  = Math.floor((diff%36e5)/6e4);
+    const secs  = Math.floor((diff%6e4)/1e3);
+    document.getElementById('cd-d').textContent = pad(days);
+    document.getElementById('cd-h').textContent = pad(hours);
+    document.getElementById('cd-m').textContent = pad(mins);
+    document.getElementById('cd-s').textContent = pad(secs);
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+
+/* ─── TIME ZONES ─────────────────── */
+const TZ_DATA = [
+  { flag:'🇺🇸', city:'Nueva York', sub:'Estados Unidos', zone:'EDT', offset:0,  host:true  },
+  { flag:'🇺🇸', city:'Chicago',    sub:'Estados Unidos', zone:'CDT', offset:-1, host:false },
+  { flag:'🇺🇸', city:'Denver',     sub:'Estados Unidos', zone:'MDT', offset:-2, host:false },
+  { flag:'🇺🇸', city:'Los Ángeles',sub:'Estados Unidos', zone:'PDT', offset:-3, host:false },
+  { flag:'🇨🇦', city:'Toronto',    sub:'Canadá',         zone:'EDT', offset:0,  host:true  },
+  { flag:'🇨🇦', city:'Vancouver',  sub:'Canadá',         zone:'PDT', offset:-3, host:false },
+  { flag:'🇲🇽', city:'Ciudad de México', sub:'México',   zone:'CST', offset:-2, host:true  },
+  { flag:'🇲🇽', city:'Monterrey',  sub:'México',         zone:'CST', offset:-2, host:false },
+  { flag:'🇨🇴', city:'Bogotá',     sub:'Colombia',       zone:'COT', offset:-1, host:false },
+  { flag:'🇵🇪', city:'Lima',       sub:'Perú',           zone:'PET', offset:-1, host:false },
+  { flag:'🇻🇪', city:'Caracas',    sub:'Venezuela',      zone:'VET', offset:0,  host:false },
+  { flag:'🇦🇷', city:'Buenos Aires',sub:'Argentina',     zone:'ART', offset:+1, host:false },
+  { flag:'🇧🇷', city:'São Paulo',  sub:'Brasil',         zone:'BRT', offset:+1, host:false },
+  { flag:'🇨🇱', city:'Santiago',   sub:'Chile',          zone:'CLT', offset:+1, host:false },
+  { flag:'🇪🇸', city:'Madrid',     sub:'España',         zone:'CEST',offset:+6, host:false },
+  { flag:'🇬🇧', city:'Londres',    sub:'Reino Unido',    zone:'BST', offset:+5, host:false },
+];
+
+function setRef(val){
+  document.getElementById('tz-input').value = val;
+  renderTZ();
+}
+
+function renderTZ(){
+  const val = document.getElementById('tz-input').value || '15:00';
+  const [hStr, mStr] = val.split(':');
+  const baseH = parseInt(hStr);
+  const baseM = parseInt(mStr);
+  const body  = document.getElementById('tz-body');
+  body.innerHTML = TZ_DATA.map(z => {
+    let h = baseH + z.offset;
+    const nextDay = h >= 24 ? '+1' : h < 0 ? '-1' : '';
+    h = ((h % 24) + 24) % 24;
+    const diff = z.offset >= 0 ? `+${z.offset}h` : `${z.offset}h`;
+    const timeStr = `${String(h).padStart(2,'0')}:${String(baseM).padStart(2,'0')}`;
+    const isHost = z.host ? ' host-row' : '';
+    const hostStar = z.host ? ' ⭐' : '';
+    return `<tr class="${isHost}">
+      <td><div class="tz-city">${z.flag} ${z.city}${hostStar}</div><div class="tz-zone">${z.sub}</div></td>
+      <td><span class="tz-zone">${z.zone}</span></td>
+      <td><span class="tz-time">${timeStr}</span> <span class="tz-note">${nextDay}</span></td>
+      <td><span class="tz-note">${diff} respecto ET</span></td>
+    </tr>`;
+  }).join('');
+}
+
+document.getElementById('tz-input').addEventListener('input', renderTZ);
+renderTZ();
+
+/* ─── TEAMS ──────────────────────── */
+const TEAMS = [
+  // UEFA
+  {flag:'🇫🇷',name:'Francia',grp:'I',conf:'uefa'},
+  {flag:'🇪🇸',name:'España',grp:'H',conf:'uefa'},
+  {flag:'🇩🇪',name:'Alemania',grp:'E',conf:'uefa'},
+  {flag:'🇵🇹',name:'Portugal',grp:'K',conf:'uefa'},
+  {flag:'🏴󠁧󠁢󠁥󠁮󠁧󠁿',name:'Inglaterra',grp:'L',conf:'uefa'},
+  {flag:'🇳🇱',name:'Países Bajos',grp:'F',conf:'uefa'},
+  {flag:'🇧🇪',name:'Bélgica',grp:'G',conf:'uefa'},
+  {flag:'🇭🇷',name:'Croacia',grp:'L',conf:'uefa'},
+  {flag:'🇦🇹',name:'Austria',grp:'J',conf:'uefa'},
+  {flag:'🇳🇴',name:'Noruega',grp:'I',conf:'uefa'},
+  {flag:'🇸🇪',name:'Suecia',grp:'F',conf:'uefa'},
+  {flag:'🇨🇭',name:'Suiza',grp:'B',conf:'uefa'},
+  {flag:'🇨🇿',name:'Chequia',grp:'A',conf:'uefa'},
+  {flag:'🏴󠁧󠁢󠁳󠁣󠁴󠁿',name:'Escocia',grp:'C',conf:'uefa'},
+  {flag:'🇧🇦',name:'Bosnia y Herz.',grp:'B',conf:'uefa'},
+  {flag:'🇹🇷',name:'Türkiye',grp:'D',conf:'uefa'},
+  // CONMEBOL
+  {flag:'🇦🇷',name:'Argentina',grp:'J',conf:'conmebol'},
+  {flag:'🇧🇷',name:'Brasil',grp:'C',conf:'conmebol'},
+  {flag:'🇨🇴',name:'Colombia',grp:'K',conf:'conmebol'},
+  {flag:'🇺🇾',name:'Uruguay',grp:'H',conf:'conmebol'},
+  {flag:'🇪🇨',name:'Ecuador',grp:'E',conf:'conmebol'},
+  {flag:'🇵🇾',name:'Paraguay',grp:'D',conf:'conmebol'},
+  // CONCACAF
+  {flag:'🇺🇸',name:'EE.UU.',grp:'D',conf:'concacaf'},
+  {flag:'🇲🇽',name:'México',grp:'A',conf:'concacaf'},
+  {flag:'🇨🇦',name:'Canadá',grp:'B',conf:'concacaf'},
+  {flag:'🇵🇦',name:'Panamá',grp:'L',conf:'concacaf'},
+  {flag:'🇭🇹',name:'Haití',grp:'C',conf:'concacaf'},
+  {flag:'🇨🇼',name:'Curaçao',grp:'E',conf:'concacaf'},
+  // AFC
+  {flag:'🇯🇵',name:'Japón',grp:'F',conf:'afc'},
+  {flag:'🇰🇷',name:'Corea del Sur',grp:'A',conf:'afc'},
+  {flag:'🇦🇺',name:'Australia',grp:'D',conf:'afc'},
+  {flag:'🇸🇦',name:'Arabia Saudí',grp:'H',conf:'afc'},
+  {flag:'🇮🇷',name:'Irán',grp:'G',conf:'afc'},
+  {flag:'🇺🇿',name:'Uzbekistán',grp:'K',conf:'afc'},
+  {flag:'🇮🇶',name:'Irak',grp:'I',conf:'afc'},
+  {flag:'🇯🇴',name:'Jordania',grp:'J',conf:'afc'},
+  {flag:'🇶🇦',name:'Catar',grp:'B',conf:'afc'},
+  // CAF
+  {flag:'🇲🇦',name:'Marruecos',grp:'C',conf:'caf'},
+  {flag:'🇸🇳',name:'Senegal',grp:'I',conf:'caf'},
+  {flag:'🇪🇬',name:'Egipto',grp:'G',conf:'caf'},
+  {flag:'🇩🇿',name:'Argelia',grp:'J',conf:'caf'},
+  {flag:'🇬🇭',name:'Ghana',grp:'L',conf:'caf'},
+  {flag:'🇹🇳',name:'Túnez',grp:'F',conf:'caf'},
+  {flag:'🇿🇦',name:'Sudáfrica',grp:'A',conf:'caf'},
+  {flag:'🇨🇮',name:'Costa de Marfil',grp:'E',conf:'caf'},
+  {flag:'🇨🇩',name:'DR Congo',grp:'K',conf:'caf'},
+  {flag:'🇨🇻',name:'Cabo Verde',grp:'H',conf:'caf'},
+  // OFC
+  {flag:'🇳🇿',name:'Nueva Zelanda',grp:'G',conf:'ofc'},
+];
+
+let currentConf = 'all';
+function showConf(conf, btn){
+  currentConf = conf;
+  document.querySelectorAll('.conf-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderTeams();
+}
+function renderTeams(){
+  const grid = document.getElementById('teams-grid');
+  const list = currentConf === 'all' ? TEAMS : TEAMS.filter(t => t.conf === currentConf);
+  grid.innerHTML = list.map(t => `
+    <div class="team-card">
+      <div class="tf">${t.flag}</div>
+      <div class="ti">
+        <div class="tc-name">${t.name}</div>
+        <div class="tc-grp">Grupo ${t.grp}</div>
+      </div>
+    </div>
+  `).join('');
+}
+renderTeams();
+
+/* ─── NAV ACTIVE ON SCROLL ────────── */
+(function(){
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks  = document.querySelectorAll('.nav a');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        navLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.nav a[href="#${e.target.id}"]`);
+        if(active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => obs.observe(s));
+})();
+</script>
+</body>
+</html>

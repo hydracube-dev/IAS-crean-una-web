@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --usa-blue: #1B3A6B;
+    --canada-red: #E61D25;
+    --mexico-green: #006847;
+    --mexico-green-light: #3CAC3B;
+    --gold: #C9A227;
+    --dark-bg: #0A1628;
+    --card-bg: #111D32;
+    --light-text: #F8F9FA;
+    --muted-text: #8B9BB4;
+    --border-subtle: #1E3050;
+    --font-display: "Montserrat", sans-serif;
+    --font-body: "Open Sans", sans-serif;
+    --font-accent: "Oswald", sans-serif;
+    --radius: 0.625rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--dark-bg);
+    color: var(--light-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-accent {
+    font-family: var(--font-accent);
+  }
+
+  .gradient-tri {
+    background: linear-gradient(135deg, #E61D25 0%, #006847 50%, #1B3A6B 100%);
+  }
+
+  .gradient-tri-text {
+    background: linear-gradient(135deg, #E61D25 0%, #006847 50%, #1B3A6B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-gold-text {
+    background: linear-gradient(135deg, #C9A227 0%, #F0D878 50%, #C9A227 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .card-bg {
+    background-color: var(--card-bg);
+  }
+
+  .badge-canada {
+    background-color: var(--canada-red);
+    color: white;
+  }
+
+  .badge-usa {
+    background-color: var(--usa-blue);
+    color: white;
+  }
+
+  .badge-mexico {
+    background-color: var(--mexico-green);
+    color: white;
+  }
+}

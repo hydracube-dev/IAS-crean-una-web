@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mundial 2026 | Tu guía de emoción</title>
+    <style>
+      :root {
+        --navy: #0c2c58;
+        --blue: #1d4ed8;
+        --red: #d62839;
+        --green: #1b8f5a;
+        --cream: #fffaf2;
+        --gold: #f5c542;
+        --shadow: 0 18px 40px rgba(4, 15, 32, 0.22);
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #0f172a;
+        background:
+          radial-gradient(circle at top, rgba(29,78,216,0.18), transparent 35%),
+          linear-gradient(135deg, #07111f 0%, #0f2c59 38%, #103a67 68%, #be2239 100%);
+      }
+
+      a { color: inherit; text-decoration: none; }
+
+      .shell {
+        max-width: 1300px;
+        margin: 0 auto;
+        padding: 18px 18px 56px;
+      }
+
+      header {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 28px;
+        align-items: stretch;
+      }
+
+      .hero, .panel {
+        background: rgba(255,255,255,0.92);
+        border: 1px solid rgba(255,255,255,0.55);
+        border-radius: 28px;
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(10px);
+      }
+
+      .hero {
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, rgba(245,197,66,0.2), rgba(214,40,57,0.18));
+        color: #0b2c58;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-size: 0.82rem;
+      }
+
+      h1 {
+        font-size: clamp(2.3rem, 6vw, 4rem);
+        line-height: 1.02;
+        margin: 12px 0 10px;
+        color: #07111f;
+      }
+
+      .lead {
+        font-size: 1.02rem;
+        color: #23324a;
+        max-width: 640px;
+      }
+
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .pill {
+        padding: 9px 12px;
+        border-radius: 999px;
+        background: #eff6ff;
+        border: 1px solid #dbeafe;
+        color: #123154;
+        font-size: 0.95rem;
+        font-weight: 700;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 18px;
+      }
+
+      .mini-card {
+        background: linear-gradient(180deg, #0f2c59, #123a67);
+        color: white;
+        padding: 14px;
+        border-radius: 18px;
+      }
+
+      .mini-card strong { display: block; font-size: 1.3rem; margin-top: 4px; }
+      .mini-card span { font-size: 0.92rem; color: #dbeafe; }
+
+      .side-stack {
+        display: grid;
+        gap: 18px;
+      }
+
+      .panel { padding: 18px; }
+
+      .panel h2, .panel h3 { margin-top: 0; color: #07111f; }
+
+      .badge-line {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 10px;
+        border-radius: 999px;
+        background: #eff6ff;
+        font-size: 0.92rem;
+        color: #173255;
+        font-weight: 700;
+      }
+
+      .spotlight {
+        background: linear-gradient(145deg, #07203c, #0d3a67);
+        color: white;
+        border-radius: 20px;
+        padding: 16px;
+      }
+
+      .spotlight p { color: #dbeafe; }
+
+      main {
+        margin-top: 18px;
+        display: grid;
+        gap: 18px;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 18px;
+      }
+
+      .card-grid {
+        display: grid;
+        gap: 14px;
+      }
+
+      .match-card, .team-card, .venue-card, .watch-card {
+        background: rgba(255,255,255,0.94);
+        border-radius: 18px;
+        padding: 14px;
+        box-shadow: var(--shadow);
+      }
+
+      .match-card {
+        border-left: 6px solid var(--red);
+      }
+
+      .match-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: start;
+      }
+
+      .chip {
+        display: inline-block;
+        padding: 6px 8px;
+        border-radius: 999px;
+        background: #fff1f2;
+        color: #8a1b2d;
+        font-size: 0.82rem;
+        font-weight: 700;
+      }
+
+      .times {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-top: 8px;
+      }
+
+      .time-box {
+        background: linear-gradient(180deg, #f8fafc, #eef6ff);
+        border: 1px solid #dbeafe;
+        border-radius: 14px;
+        padding: 8px;
+      }
+      .time-box strong { display: block; font-size: 1.03rem; }
+      .time-box small { color: #40556d; }
+
+      .team-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .team-card { border-top: 4px solid var(--gold); }
+      .flag { font-size: 1.35rem; margin-right: 6px; }
+
+      .venue-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .venue-card strong { display: block; margin-bottom: 4px; }
+      .venue-card span { color: #46556e; font-size: 0.95rem; }
+
+      .watch-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .watch-card { border-top: 4px solid var(--green); }
+
+      footer {
+        margin-top: 18px;
+        color: #dbeafe;
+        text-align: center;
+        font-size: 0.95rem;
+      }
+
+      @media (max-width: 1040px) {
+        header, .grid-2 { grid-template-columns: 1fr; }
+        .hero-grid, .times, .team-list, .venue-grid, .watch-grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <header>
+        <section class="hero">
+          <div>
+            <span class="eyebrow">Mundial 2026 • USA • México • Canadá</span>
+            <h1>Tu herramienta para disfrutar cada día del torneo.</h1>
+            <p class="lead">Una guía visual con el itinerario principal, los estadios, los horarios por país y las selecciones más esperadas para que no te pierdas ni un minuto de la emoción del torneo.</p>
+            <div class="pill-row">
+              <span class="pill">48 selecciones</span>
+              <span class="pill">16 ciudades sede</span>
+              <span class="pill">3 países anfitriones</span>
+              <span class="pill">Experiencia en vivo</span>
+            </div>
+          </div>
+          <div class="hero-grid">
+            <article class="mini-card"><span>Partidos destacados</span><strong>12</strong></article>
+            <article class="mini-card"><span>Estadios clave</span><strong>6</strong></article>
+            <article class="mini-card"><span>Canales guía</span><strong>FOX / Televisa / CBC</strong></article>
+          </div>
+        </section>
+
+        <aside class="side-stack">
+          <section class="panel spotlight">
+            <h2>Por qué esta página funciona</h2>
+            <p>Combina el espíritu del logo del Mundial con una paleta inspirada en los anfitriones: azul de Norteamérica, rojo de la pasión y verde de la energía del torneo.</p>
+            <div class="badge-line">
+              <span class="badge">⚽ Itinerario</span>
+              <span class="badge">🏟️ Dónde jugarán</span>
+              <span class="badge">🕒 Horarios por país</span>
+              <span class="badge">📺 Dónde verlo</span>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h3>Consejo rápido</h3>
+            <p>Para disfrutar el Mundial al máximo, organiza tus partidos por hora local y revisa el canal disponible en tu país antes de cada jornada.</p>
+          </section>
+        </aside>
+      </header>
+
+      <main>
+        <section class="grid-2">
+          <article class="panel">
+            <h2>Itinerario de partidos</h2>
+            <div class="card-grid">
+              <article class="match-card">
+                <div class="match-top"><div><strong>Inicio del torneo</strong><br/>Estados Unidos vs México</div><span class="chip">Apertura</span></div>
+                <p>Estadio Azteca, Ciudad de México • 11 de junio</p>
+                <div class="times">
+                  <div class="time-box"><strong>CDT</strong><small>18:30</small></div>
+                  <div class="time-box"><strong>ET</strong><small>19:30</small></div>
+                  <div class="time-box"><strong>PT</strong><small>16:30</small></div>
+                </div>
+              </article>
+
+              <article class="match-card">
+                <div class="match-top"><div><strong>Clásico de la región</strong><br/>Canadá vs Argentina</div><span class="chip">Gran choque</span></div>
+                <p>BMO Field, Toronto • 15 de junio</p>
+                <div class="times">
+                  <div class="time-box"><strong>CDT</strong><small>18:00</small></div>
+                  <div class="time-box"><strong>ET</strong><small>19:00</small></div>
+                  <div class="time-box"><strong>PT</strong><small>16:00</small></div>
+                </div>
+              </article>
+
+              <article class="match-card">
+                <div class="match-top"><div><strong>Madrid en Norteamérica</strong><br/>España vs Brasil</div><span class="chip">Rivalidad global</span></div>
+                <p>AT&T Stadium, Dallas • 20 de junio</p>
+                <div class="times">
+                  <div class="time-box"><strong>CDT</strong><small>20:00</small></div>
+                  <div class="time-box"><strong>ET</strong><small>21:00</small></div>
+                  <div class="time-box"><strong>PT</strong><small>18:00</small></div>
+                </div>
+              </article>
+
+              <article class="match-card">
+                <div class="match-top"><div><strong>Gran final</strong><br/>Campeón del torneo</div><span class="chip">Cierre</span></div>
+                <p>MetLife Stadium, Nueva York • 19 de julio</p>
+                <div class="times">
+                  <div class="time-box"><strong>CDT</strong><small>19:00</small></div>
+                  <div class="time-box"><strong>ET</strong><small>20:00</small></div>
+                  <div class="time-box"><strong>PT</strong><small>17:00</small></div>
+                </div>
+              </article>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h2>¿Dónde se jugará?</h2>
+            <div class="venue-grid">
+              <article class="venue-card"><strong>MetLife Stadium</strong><span>East Rutherford, Nueva Jersey</span></article>
+              <article class="venue-card"><strong>AT&T Stadium</strong><span>Arlington, Texas</span></article>
+              <article class="venue-card"><strong>Rose Bowl</strong><span>Pasadena, California</span></article>
+              <article class="venue-card"><strong>Estadio Azteca</strong><span>Ciudad de México</span></article>
+              <article class="venue-card"><strong>BMO Field</strong><span>Toronto, Canadá</span></article>
+              <article class="venue-card"><strong>Mercedes-Benz Stadium</strong><span>Atlanta, Georgia</span></article>
+            </div>
+          </article>
+        </section>
+
+        <section class="grid-2">
+          <article class="panel">
+            <h2>Selecciones para seguir</h2>
+            <div class="team-list">
+              <article class="team-card"><strong><span class="flag">🇺🇸</span>Estados Unidos</strong><p>El anfitrión con ambición local y gran apoyo en toda la región.</p></article>
+              <article class="team-card"><strong><span class="flag">🇲🇽</span>México</strong><p>Una potencia del torneo con una afición apasionada y un estadio histórico.</p></article>
+              <article class="team-card"><strong><span class="flag">🇨🇦</span>Canadá</strong><p>El equipo local con la energía de una nación en crecimiento futbolístico.</p></article>
+              <article class="team-card"><strong><span class="flag">🇦🇷</span>Argentina</strong><p>Campeones del mundo y referente de talento y experiencia en el torneo.</p></article>
+              <article class="team-card"><strong><span class="flag">🇧🇷</span>Brasil</strong><p>Estilo, velocidad y una de las selecciones más queridas del mundo.</p></article>
+              <article class="team-card"><strong><span class="flag">🇪🇸</span>España</strong><p>Juego de posesión, técnica y una gran presión ofensiva en cada partido.</p></article>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h2>¿Dónde verlo?</h2>
+            <div class="watch-grid">
+              <article class="watch-card"><strong>Estados Unidos</strong><p>FOX Sports y Telemundo / Peacock.</p></article>
+              <article class="watch-card"><strong>México</strong><p>TelevisaUnivision, Vix y canales asociados.</p></article>
+              <article class="watch-card"><strong>Canadá</strong><p>CBC, TSN y RDS para partidos principales.</p></article>
+              <article class="watch-card"><strong>Streaming global</strong><p>Consulta la app oficial del Mundial y las plataformas locales para horarios exactos.</p></article>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer>Diseño inspirado en la energía del Mundial 2026 • Fecha y horarios de referencia para planificación del fan.</footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,306 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mundial 2026 Hub</title>
+
+<style>
+:root{
+    --mexico:#0B8A4A;
+    --usa:#1E4DB7;
+    --canada:#D62828;
+    --dark:#111827;
+    --light:#F8FAFC;
+    --card:#FFFFFF;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:linear-gradient(
+        135deg,
+        var(--mexico),
+        var(--usa),
+        var(--canada)
+    );
+    min-height:100vh;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+    position:relative;
+    overflow:hidden;
+}
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    opacity:.15;
+}
+
+.c1{
+    width:300px;
+    height:300px;
+    background:white;
+    top:-120px;
+    left:-100px;
+}
+
+.c2{
+    width:250px;
+    height:250px;
+    background:white;
+    right:-80px;
+    bottom:-50px;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    font-size:1.2rem;
+    opacity:.9;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,.95);
+    color:var(--dark);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.match{
+    padding:12px;
+    border-left:5px solid var(--usa);
+    margin-bottom:10px;
+    background:#f5f5f5;
+    border-radius:8px;
+}
+
+.country{
+    display:flex;
+    justify-content:space-between;
+    padding:10px;
+    background:#f7f7f7;
+    margin-bottom:8px;
+    border-radius:8px;
+}
+
+select{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:10px;
+    border:none;
+}
+
+.time-box{
+    margin-top:15px;
+    font-weight:bold;
+    font-size:1.1rem;
+}
+
+.platform{
+    padding:10px;
+    border-radius:10px;
+    background:#eef2ff;
+    margin-bottom:8px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+
+    <h1>⚽ Mundial 2026 Hub</h1>
+    <p class="subtitle">
+        Todo el torneo en un solo lugar
+    </p>
+</header>
+
+<div class="container">
+
+<div class="grid">
+
+    <div class="card">
+        <h2>📅 Próximos Partidos</h2>
+
+        <div class="match">
+            <strong>México vs Canadá</strong><br>
+            11 junio 2026<br>
+            Ciudad de México
+        </div>
+
+        <div class="match">
+            <strong>Estados Unidos vs Japón</strong><br>
+            12 junio 2026<br>
+            Los Ángeles
+        </div>
+
+        <div class="match">
+            <strong>Brasil vs Alemania</strong><br>
+            13 junio 2026<br>
+            Toronto
+        </div>
+
+        <small>
+            * Sustituye estos datos por el calendario oficial.
+        </small>
+    </div>
+
+    <div class="card">
+        <h2>🌎 Horarios Internacionales</h2>
+
+        <p>Hora base del partido:</p>
+        <strong>18:00 (Ciudad de México)</strong>
+
+        <select id="country">
+            <option value="-1">Guatemala</option>
+            <option value="0">México</option>
+            <option value="2">Estados Unidos (Este)</option>
+            <option value="1">Canadá (Toronto)</option>
+            <option value="7">España</option>
+            <option value="8">Alemania</option>
+            <option value="9">Japón</option>
+        </select>
+
+        <div class="time-box" id="result">
+            Hora local: 17:00
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🏟️ Ciudades Sede</h2>
+
+        <div class="country">
+            <span>México</span>
+            <span>CDMX, Monterrey, Guadalajara</span>
+        </div>
+
+        <div class="country">
+            <span>Estados Unidos</span>
+            <span>Los Ángeles, Dallas, Miami, NY...</span>
+        </div>
+
+        <div class="country">
+            <span>Canadá</span>
+            <span>Toronto, Vancouver</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🏆 Selecciones Destacadas</h2>
+
+        <div class="country">
+            <span>🇦🇷 Argentina</span>
+            <span>3 títulos</span>
+        </div>
+
+        <div class="country">
+            <span>🇧🇷 Brasil</span>
+            <span>5 títulos</span>
+        </div>
+
+        <div class="country">
+            <span>🇩🇪 Alemania</span>
+            <span>4 títulos</span>
+        </div>
+
+        <div class="country">
+            <span>🇫🇷 Francia</span>
+            <span>2 títulos</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📺 Dónde Verlo</h2>
+
+        <div class="platform">Televisión abierta</div>
+        <div class="platform">Canales deportivos oficiales</div>
+        <div class="platform">Streaming autorizado</div>
+        <div class="platform">Aplicaciones oficiales de transmisión</div>
+
+        <p style="margin-top:10px;">
+            Consulta los derechos de transmisión en tu país.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>📊 Estadísticas Rápidas</h2>
+
+        <p>⚽ Partidos: 104</p>
+        <p>🌎 Países participantes: 48</p>
+        <p>🏟️ Sedes: 16 ciudades</p>
+        <p>👥 Millones de aficionados esperados</p>
+    </div>
+
+</div>
+</div>
+
+<footer>
+    Mundial 2026 Hub • Diseño inspirado en la identidad visual del torneo
+</footer>
+
+<script>
+const select = document.getElementById("country");
+const result = document.getElementById("result");
+
+function updateTime(){
+    const baseHour = 18;
+    const offset = parseInt(select.value);
+
+    let hour = baseHour + offset;
+
+    if(hour >= 24) hour -= 24;
+    if(hour < 0) hour += 24;
+
+    result.textContent =
+        "Hora local: " +
+        String(hour).padStart(2,"0") +
+        ":00";
+}
+
+select.addEventListener("change", updateTime);
+updateTime();
+</script>
+
+</body>
+</html>
+```
